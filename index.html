@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Sunny Rajbhar — Computer Science student and aspiring Cloud & DevOps developer.">
+  <title>Sunny Rajbhar | Cloud & DevOps Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="ambient ambient-one"></div><div class="ambient ambient-two"></div>
+  <header class="nav-wrap">
+    <nav class="nav container" aria-label="Main navigation">
+      <a class="logo" href="#home"><span class="logo-mark">S</span> SUNNY<span class="logo-dot">.</span></a>
+      <div class="nav-links">
+        <a href="#about">About</a><a href="#projects">Projects</a><a href="#skills">Skills</a><a href="#contact">Contact</a>
+      </div>
+      <a class="nav-cta" href="#contact">Let's connect <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+    </nav>
+  </header>
+  <main>
+    <section class="hero container" id="home">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="status-dot"></span> COMPUTER SCIENCE STUDENT</p>
+        <h1>Building for the<br><span class="gradient-text">cloud & beyond.</span></h1>
+        <p class="hero-lead">Hi, I'm <strong>Sunny Rajbhar</strong> — a Computer Science student exploring web development, cloud computing, and DevOps. I enjoy turning ideas into useful, reliable digital experiences.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#projects">Explore my work <i class="fa-solid fa-arrow-right"></i></a>
+          <a class="button button-ghost" href="#contact">Get in touch</a>
+        </div>
+        <div class="hero-meta"><span><i class="fa-solid fa-location-dot"></i> Maharashtra, India</span><span><i class="fa-solid fa-code"></i> Learning by building</span></div>
+      </div>
+      <div class="hero-visual" aria-label="Decorative cloud computing illustration">
+        <div class="orbit orbit-a"></div><div class="orbit orbit-b"></div>
+        <div class="cloud-card">
+          <div class="cloud-top"><span class="mini-dot"></span><span class="mini-dot"></span><span class="mini-dot"></span><span class="cloud-label">cloud / portfolio</span></div>
+          <div class="cloud-icon"><i class="fa-solid fa-cloud-arrow-up"></i></div>
+          <div class="terminal">
+            <p><span class="prompt">$</span> git push origin main</p>
+            <p class="success"><i class="fa-solid fa-check"></i> Deployment pipeline ready</p>
+            <p><span class="prompt">$</span> aws s3 sync ./site s3://portfolio</p>
+            <p class="success"><i class="fa-solid fa-check"></i> Static site synced</p>
+          </div>
+        </div>
+        <div class="floating-chip chip-top"><i class="fa-brands fa-aws"></i> AWS</div>
+        <div class="floating-chip chip-bottom"><i class="fa-brands fa-github"></i> GitHub</div>
+      </div>
+    </section>
+    <section class="section container" id="about">
+      <div class="section-heading"><p class="eyebrow">A LITTLE ABOUT ME</p><h2>Curious mind.<br><span class="muted">Practical builder.</span></h2></div>
+      <div class="about-grid">
+        <p class="about-text">I'm currently pursuing <strong>TY B.Sc. Computer Science</strong>. My focus is on strengthening my foundations in programming and building projects that help me understand how applications are developed, deployed, and maintained.</p>
+        <div class="about-note"><i class="fa-solid fa-compass"></i><div><strong>What I'm working toward</strong><p>Growing my skills in cloud infrastructure, automation, and modern web technologies—one project at a time.</p></div></div>
+      </div>
+    </section>
+    <section class="section container" id="projects">
+      <div class="section-heading row-heading"><div><p class="eyebrow">SELECTED WORK</p><h2>Projects that <span class="muted">teach me.</span></h2></div><span class="section-count">01 — 03</span></div>
+      <div class="project-grid">
+        <article class="project-card">
+          <div class="project-visual watch-visual"><span class="visual-tag">WEB DEVELOPMENT</span><i class="fa-regular fa-clock"></i><div class="visual-lines"></div></div>
+          <div class="project-content"><div class="project-title"><h3>Online Watch Shop</h3><span class="project-number">01</span></div><p>A responsive watch catalog with brand and product-type filtering, price sorting, and a MongoDB-backed API.</p><div class="tags"><span>React</span><span>Node.js</span><span>MongoDB</span></div><a class="project-link" href="https://github.com/chmcs2026sunnyrajbhar-del/MERN-online-watch-shop" target="_blank" rel="noopener">View source <i class="fa-solid fa-arrow-up-right-from-square"></i></a></div>
+        </article>
+        <article class="project-card">
+          <div class="project-visual rental-visual"><span class="visual-tag">FULL STACK</span><i class="fa-solid fa-car-side"></i><i class="fa-solid fa-motorcycle bike-icon"></i><div class="road"></div></div>
+          <div class="project-content"><div class="project-title"><h3>Car & Bike Rental</h3><span class="project-number">02</span></div><p>A rental management web application concept for browsing vehicles and handling rental requests, including driving-license verification.</p><div class="tags"><span>MERN</span><span>REST API</span><span>Verification</span></div><a class="project-link" href="https://github.com/Sunny4689/car-bike-rental" target="_blank" rel="noopener">View source <i class="fa-solid fa-arrow-up-right-from-square"></i></a></div>
+        </article>
+        <article class="project-card">
+          <div class="project-visual cloud-visual"><span class="visual-tag">CLOUD & DEVOPS</span><i class="fa-brands fa-aws"></i><div class="cloud-stack"><span></span><span></span><span></span></div></div>
+          <div class="project-content"><div class="project-title"><h3>Cloud Portfolio</h3><span class="project-number">03</span></div><p>This portfolio project: a static website designed for Amazon S3 hosting and CloudFront delivery with HTTPS.</p><div class="tags"><span>HTML/CSS</span><span>Amazon S3</span><span>CloudFront</span></div><a class="project-link" href="#deployment">Deployment guide <i class="fa-solid fa-arrow-down"></i></a></div>
+        </article>
+      </div>
+    </section>
+    <section class="section container" id="skills">
+      <div class="section-heading"><p class="eyebrow">TOOLKIT</p><h2>Learning, <span class="muted">building, improving.</span></h2></div>
+      <div class="skills-grid">
+        <div class="skill"><i class="fa-brands fa-html5"></i><span>HTML & CSS</span></div><div class="skill"><i class="fa-brands fa-js"></i><span>JavaScript</span></div>
+        <div class="skill"><i class="fa-brands fa-react"></i><span>React</span></div><div class="skill"><i class="fa-brands fa-node-js"></i><span>Node.js / Express</span></div>
+        <div class="skill"><i class="fa-solid fa-database"></i><span>MongoDB</span></div><div class="skill"><i class="fa-brands fa-git-alt"></i><span>Git & GitHub</span></div>
+        <div class="skill"><i class="fa-brands fa-aws"></i><span>AWS (learning)</span></div><div class="skill"><i class="fa-solid fa-terminal"></i><span>CLI & Linux basics</span></div>
+      </div>
+    </section>
+    <section class="section deployment-section container" id="deployment">
+      <div class="deployment-box"><div><p class="eyebrow">CURRENT TASK</p><h2>From local files<br>to the <span class="gradient-text">cloud.</span></h2><p>This site is prepared for static hosting. Follow the README to upload it to S3 and serve it through CloudFront.</p></div><div class="deploy-icon"><i class="fa-solid fa-cloud-arrow-up"></i><span>HTTPS</span></div></div>
+    </section>
+    <section class="contact-section" id="contact">
+      <div class="container contact-inner"><p class="eyebrow">HAVE A PROJECT IN MIND?</p><h2>Let's build<br><span class="gradient-text">something useful.</span></h2><p>I'm open to learning opportunities, collaboration, and connecting with fellow developers.</p><a class="button button-primary" href="mailto:rajbharsunny898@gmail.com">Say hello <i class="fa-solid fa-paper-plane"></i></a><p class="email-note">rajbharsunny898@gmail.com</p></div>
+    </section>
+  </main>
+  <footer class="footer container"><a class="logo" href="#home"><span class="logo-mark">S</span> SUNNY<span class="logo-dot">.</span></a><p>© 2026 Sunny Rajbhar. Built with HTML & CSS.</p><a href="#home" class="back-top">Back to top ↑</a></footer>
+</body>
+</html>
